@@ -82,6 +82,10 @@
         enable = true;
       };
 
+      clangd = {
+        enable = true;
+      };
+
       cssls = {
         enable = true;
       };
