@@ -8,5 +8,6 @@
     ../../../home-manager/programs/intellij
     ../../../home-manager/programs/lmstudio
     ../../../home-manager/programs/obs
+    ../../../home-manager/programs/vscode
   ];
 }

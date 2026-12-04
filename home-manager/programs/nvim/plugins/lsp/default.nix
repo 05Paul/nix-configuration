@@ -90,6 +90,10 @@
         enable = true;
       };
 
+      dafny = {
+        enable = true;
+      };
+
       dockerls = {
         enable = true;
       };
