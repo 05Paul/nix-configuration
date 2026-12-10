@@ -41,8 +41,6 @@ local function enableLaptopMonitor()
         scale = laptopMonitor.scale,
         disabled = false,
     })
-
-    hl.exec_cmd("hyprctl reload") -- HACK: should not be required in 0.56
 end
 
 hl.bind(

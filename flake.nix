@@ -3,7 +3,7 @@
   
   inputs = {
     nixpkgs = {
-       url = "github:NixOS/nixpkgs/nixos-26.05";
+       url = "github:NixOS/nixpkgs/nixos-26.11";
     };
 
     nixpkgs-unstable = {
@@ -15,7 +15,7 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -25,17 +25,17 @@
     };
 
     nixvim = {
-      url = "github:nix-community/nixvim/nixos-26.05";
+      url = "github:nix-community/nixvim/nixos-26.11";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     stylix = {
-      url = "github:nix-community/stylix/release-26.05";
+      url = "github:nix-community/stylix/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nix-flatpak = {
-      url = "github:gmodena/nix-flatpak/?ref=v0.6.0";
+      url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
     };
 
     noctalia-greeter = {

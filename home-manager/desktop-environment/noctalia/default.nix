@@ -40,10 +40,14 @@ let
 in
 {
   imports = [
-    (home-manager-unstable + "/modules/programs/noctalia/default.nix")
     ../gnome-keyring
     ../../programs/bitwarden-cli
   ];
+
+  stylix.targets.noctalia = {
+    fonts.enable = false;
+    polarity.enable = false;
+  };
 
   programs.noctalia = {
     enable = true;
@@ -287,29 +291,9 @@ in
           skip_annotate_on_copy_save = true;
         };
       };
-    
-      theme = {
-        builtin = "Catppuccin";
-        community_palette = "Catppuccin Mocha Blue";
-        mode = "dark";
-        source = "community";
-        wallpaper_scheme = "m3-content";
-    
-        templates = {
-          enable_builtin_templates = false;
-        };
-      };
-    
+       
       wallpaper = {
         directory = "/home/paul/.styles";
-    
-        default = {
-          path = "/home/paul/.styles/catppuccin-mocha/background.jpg";
-        };
-
-        last = {
-          path = "/home/paul/.styles/catppuccin-mocha/background.jpg";
-        };
       };
     
       widget = {
