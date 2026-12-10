@@ -60,6 +60,7 @@ in
           capsule = true;
           capsule_opacity = 0.75;
           capsule_padding = 10.0;
+          compositor_blur = false;
           font_scale = 1.25;
           margin_ends = 10;
           thickness = 50;
@@ -165,12 +166,6 @@ in
         };
       };
 
-      launcher = {
-        pinned = [
-          "com.github.xournalpp.xournalpp"
-        ];
-      };
-
       location = {
         auto_locate = true;
       };
@@ -206,7 +201,7 @@ in
             type = "login_box";
     
             settings = {
-              background_color = "surface_variant";
+              background_color = "surface_container";
               background_opacity = 0.8;
               background_radius = 12.0;
               center_password_text = true;
@@ -286,9 +281,16 @@ in
 
         screenshot = {
           annotate = true;
-          confirm_region = true;
+          confirm_region = false;
           save_to_file = true;
           skip_annotate_on_copy_save = true;
+        };
+
+        launcher = {
+          default_view = "all";
+          pinned = [
+            "com.github.xournalpp.xournalpp"
+          ];
         };
       };
        

@@ -56,14 +56,6 @@ hl.bind(
 )
 
 hl.bind(
-    mainMod .. " + SUPER_L",
-    hl.dsp.exec_cmd("noctalia msg panel-toggle control-center home"),
-    {
-        description = "Control center",
-    }
-)
-
-hl.bind(
     mainMod .. " + Space",
     hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"),
     {
