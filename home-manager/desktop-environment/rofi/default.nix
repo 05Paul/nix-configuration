@@ -12,20 +12,23 @@ in
 
   programs.rofi = {
     enable = true;
-    modes = [
-      "combi"
-      "window"
-      "drun"
-    ];
-    font = lib.mkForce "JetBrainsMono Nerd Font 18";
-    extraConfig = {
+    settings = {
+      modes = [
+        "combi"
+        "window"
+        "drun"
+      ];
+      font = lib.mkForce "JetBrainsMono Nerd Font 18";
+      
       modi = "combi";
       show-icons = true;
       display-combi = "";
       display-drun = "";
       display-window = "";
+      
+      terminal = "/home/paul/.nix-profile/bin/alacritty";
     };
-    terminal = "/home/paul/.nix-profile/bin/alacritty";
+
     theme = {
       "*" = {
         fg = mkLiteral "#${colors.base05}FF";
